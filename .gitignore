@@ -1,0 +1,6 @@
+.codex-attachments/
+.venv/
+__pycache__/
+*.pt
+.playwright-cli/
+output/playwright/
