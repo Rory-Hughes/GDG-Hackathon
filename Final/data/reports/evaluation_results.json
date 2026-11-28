@@ -1,0 +1,60 @@
+{
+  "model": "SlotOccupancyNet (4-ch RGB+Sobel CNN) trained on Parking Lot Monitoring System v3 (YOLOv8)",
+  "dataset_name": "Parking Lot Monitoring System.v3i.yolov8",
+  "splits": {
+    "train": {
+      "total_slot_evaluations": 21087,
+      "accuracy_pct": 96.87,
+      "precision_pct": 96.55,
+      "recall_pct": 98.95,
+      "f1_pct": 97.73,
+      "avg_latency_ms": 2.1,
+      "effective_fps": 476.7,
+      "occupancy_mae": 0.25,
+      "confusion_matrix": {
+        "tp": 14204,
+        "fp": 508,
+        "tn": 6224,
+        "fn": 151
+      },
+      "split": "train",
+      "frames": 1064
+    },
+    "val": {
+      "total_slot_evaluations": 6291,
+      "accuracy_pct": 93.67,
+      "precision_pct": 94.47,
+      "recall_pct": 96.51,
+      "f1_pct": 95.48,
+      "avg_latency_ms": 0.84,
+      "effective_fps": 1196.6,
+      "occupancy_mae": 0.22,
+      "confusion_matrix": {
+        "tp": 4204,
+        "fp": 246,
+        "tn": 1689,
+        "fn": 152
+      },
+      "split": "val",
+      "frames": 304
+    },
+    "test": {
+      "total_slot_evaluations": 2538,
+      "accuracy_pct": 94.29,
+      "precision_pct": 94.55,
+      "recall_pct": 96.79,
+      "f1_pct": 95.65,
+      "avg_latency_ms": 0.83,
+      "effective_fps": 1209.8,
+      "occupancy_mae": 0.23,
+      "confusion_matrix": {
+        "tp": 1596,
+        "fp": 92,
+        "tn": 797,
+        "fn": 53
+      },
+      "split": "test",
+      "frames": 152
+    }
+  }
+}

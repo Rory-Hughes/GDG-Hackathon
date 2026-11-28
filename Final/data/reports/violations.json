@@ -1,0 +1,110 @@
+[
+  {
+    "violation_id": "7e21a448",
+    "timestamp": "2026-11-28 11:53:23",
+    "violation_type": "Double Parked / Straddling",
+    "zone_id": "B3+B4",
+    "track_id": 1,
+    "dwell_seconds": 2.0,
+    "plate_text": "LOCAL-001",
+    "evidence_path": "C:\\Users\\Ganesha\\VSC\\GDGSJ\\data\\evidence\\violation_20261128_115323_7e21a448.jpg",
+    "status": "Pending Review",
+    "notes": ""
+  },
+  {
+    "violation_id": "4aec2563",
+    "timestamp": "2026-11-28 11:53:23",
+    "violation_type": "Fire Lane",
+    "zone_id": "FL1",
+    "track_id": 4,
+    "dwell_seconds": 2.0,
+    "plate_text": "LOCAL-004",
+    "evidence_path": "C:\\Users\\Ganesha\\VSC\\GDGSJ\\data\\evidence\\violation_20261128_115323_4aec2563.jpg",
+    "status": "Pending Review",
+    "notes": ""
+  },
+  {
+    "violation_id": "5c677aad",
+    "timestamp": "2026-11-28 11:53:23",
+    "violation_type": "No Parking Zone",
+    "zone_id": "NP1",
+    "track_id": 8,
+    "dwell_seconds": 2.0,
+    "plate_text": "LOCAL-008",
+    "evidence_path": "C:\\Users\\Ganesha\\VSC\\GDGSJ\\data\\evidence\\violation_20261128_115323_5c677aad.jpg",
+    "status": "Pending Review",
+    "notes": ""
+  },
+  {
+    "violation_id": "78b84e66",
+    "timestamp": "2026-11-28 12:01:05",
+    "violation_type": "Double Parked / Straddling",
+    "zone_id": "B3+B4",
+    "track_id": 1,
+    "dwell_seconds": 2.0,
+    "plate_text": "LOCAL-001",
+    "evidence_path": "data\\evidence\\violation_20261128_120105_78b84e66.jpg",
+    "status": "Pending Review",
+    "notes": ""
+  },
+  {
+    "violation_id": "8a86bbc5",
+    "timestamp": "2026-11-28 12:01:05",
+    "violation_type": "Fire Lane",
+    "zone_id": "FL1",
+    "track_id": 4,
+    "dwell_seconds": 2.0,
+    "plate_text": "LOCAL-004",
+    "evidence_path": "data\\evidence\\violation_20261128_120105_8a86bbc5.jpg",
+    "status": "Pending Review",
+    "notes": ""
+  },
+  {
+    "violation_id": "58646649",
+    "timestamp": "2026-11-28 12:01:05",
+    "violation_type": "No Parking Zone",
+    "zone_id": "NP1",
+    "track_id": 8,
+    "dwell_seconds": 2.0,
+    "plate_text": "LOCAL-008",
+    "evidence_path": "data\\evidence\\violation_20261128_120105_58646649.jpg",
+    "status": "Pending Review",
+    "notes": ""
+  },
+  {
+    "violation_id": "43555068",
+    "timestamp": "2026-11-28 12:03:01",
+    "violation_type": "Double Parked / Straddling",
+    "zone_id": "B3+B4",
+    "track_id": 1,
+    "dwell_seconds": 2.0,
+    "plate_text": "LOCAL-001",
+    "evidence_path": "data\\evidence\\violation_20261128_120301_43555068.jpg",
+    "status": "Pending Review",
+    "notes": ""
+  },
+  {
+    "violation_id": "8401b98c",
+    "timestamp": "2026-11-28 12:03:01",
+    "violation_type": "Fire Lane",
+    "zone_id": "FL1",
+    "track_id": 4,
+    "dwell_seconds": 2.0,
+    "plate_text": "LOCAL-004",
+    "evidence_path": "data\\evidence\\violation_20261128_120301_8401b98c.jpg",
+    "status": "Pending Review",
+    "notes": ""
+  },
+  {
+    "violation_id": "b0312667",
+    "timestamp": "2026-11-28 12:03:02",
+    "violation_type": "No Parking Zone",
+    "zone_id": "NP1",
+    "track_id": 10,
+    "dwell_seconds": 2.0,
+    "plate_text": "LOCAL-010",
+    "evidence_path": "data\\evidence\\violation_20261128_120302_b0312667.jpg",
+    "status": "Pending Review",
+    "notes": ""
+  }
+]

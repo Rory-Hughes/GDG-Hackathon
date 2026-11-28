@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/campuspark.db
+data/uploads/
+frontend/node_modules/
+frontend/dist/
+.pytest_cache/
