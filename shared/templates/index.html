@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card footage" aria-labelledby="footage-heading">
+  <h2 id="footage-heading">Original camera footage</h2>
+  <video id="clip" controls playsinline preload="metadata" muted
+         aria-label="Recorded footage of the monitored parking row"
+         src="{{ url_for('static', filename='lot.mp4') }}"></video>
+  <p class="clip-credit">Footage by <a href="https://www.pexels.com/video/aerial-footage-of-a-parking-lot-5587732/">Oleh Shtohryn on Pexels</a></p>
+</section>
+
+<section class="card parking" aria-labelledby="map-heading">
+  <h2 id="map-heading">Privacy-aware parking map</h2>
+  <p id="status" role="status">Loading replay…</p>
+  <div id="dashboard" data-replay-url="{{ url_for('static', filename='replay.json') }}" hidden>
+    <dl class="metrics occupancy-metrics">
+      <div class="metric"><dt class="k">Available</dt><dd class="v" id="available"></dd></div>
+      <div class="metric"><dt class="k">Occupied</dt><dd class="v" id="occupied"></dd></div>
+      <div class="metric"><dt class="k">Total capacity</dt><dd class="v" id="capacity"></dd></div>
+    </dl>
+    <div class="lot">
+      <ol id="stalls" class="stalls" aria-label="Parking stalls"></ol>
+      <div class="aisle" aria-hidden="true"></div>
+    </div>
+    <p class="map-caption">The map shows only stall occupancy and follows the video as it plays.</p>
+  </div>
+</section>
+
+<template id="stall-template">
+  <li class="stall">
+    <strong class="stall-id"></strong>
+    <span class="car" aria-hidden="true"></span>
+    <span class="stall-status"></span>
+  </li>
+</template>
+<script src="{{ url_for('static', filename='replay.js') }}" defer></script>
+{% endblock %}

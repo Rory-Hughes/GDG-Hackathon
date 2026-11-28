@@ -1,0 +1,103 @@
+/* Shared look for the Flask and FastAPI UIs. Streamlit and Gradio read theme.py instead. */
+:root { --accent: #6d28d9; --ink: #111827; --muted: #6b7280; --bg: #f8fafc; --card: #ffffff; --line: #e5e7eb; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+header { background: var(--accent); color: #fff; padding: 20px 32px; }
+header h1 { margin: 0; font-size: 22px; font-weight: 700; }
+header p { margin: 4px 0 0; opacity: .85; font-size: 14px; }
+main { max-width: 1040px; margin: 28px auto; padding: 0 20px; display: grid; grid-template-columns: 1fr 1.4fr; gap: 20px; }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; } }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+.card h2 { margin: 0 0 14px; font-size: 16px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+label { display: block; font-size: 14px; font-weight: 600; margin: 12px 0 6px; }
+textarea, input[type=file] { width: 100%; font: inherit; padding: 10px; border: 1px solid var(--line); border-radius: 8px; }
+textarea { min-height: 120px; resize: vertical; }
+input[type=range] { width: 100%; accent-color: var(--accent); }
+button { margin-top: 16px; width: 100%; padding: 12px; font: inherit; font-weight: 700; color: #fff; background: var(--accent); border: 0; border-radius: 8px; cursor: pointer; }
+button:hover { filter: brightness(1.08); }
+.metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; }
+.metric { border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+.metric .k { font-size: 12px; color: var(--muted); }
+.metric .v { font-size: 28px; font-weight: 800; color: var(--accent); }
+.summary { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; margin-bottom: 16px; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+th { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; }
+.bars .row { display: grid; grid-template-columns: 110px 1fr 40px; align-items: center; gap: 8px; font-size: 13px; margin: 6px 0; }
+.bars .bar { height: 12px; background: var(--accent); border-radius: 6px; opacity: .85; }
+.empty { color: var(--muted); font-size: 14px; }
+footer { text-align: center; color: var(--muted); font-size: 13px; padding: 24px; }
+code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-size: 13px; }
+
+body { background: #f2f5ef; }
+main { align-items: start; }
+.footage video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 24 / 19;
+  background: #162723;
+  border-radius: 8px;
+}
+.clip-credit, .map-caption, #status { margin: 12px 0 0; font-size: 13px; color: #53625d; }
+.clip-credit a { color: var(--accent); }
+.occupancy-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 0; }
+.occupancy-metrics dd { margin: 2px 0 0; }
+.occupancy-metrics .metric:first-child { background: #e9f7e9; border-color: #d4e9d9; }
+.lot { padding: 14px 12px 0; border-radius: 12px; background: #263834; }
+.stalls {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.stall {
+  display: grid;
+  min-width: 0;
+  justify-items: center;
+  align-content: space-between;
+  gap: 12px;
+  padding: 8px 2px;
+  border: 1px solid #a6b7a4;
+  border-bottom: 0;
+  background: #334c45;
+  color: #e5f8df;
+  transition: background-color 220ms ease;
+}
+.stall + .stall { border-left: 0; }
+.stall.occupied { background: #475448; color: #fff1cf; }
+.stall-status { font-size: 11px; font-weight: 600; }
+.car {
+  position: relative;
+  display: block;
+  width: 28px;
+  height: 53px;
+  border: 1px solid #efba71;
+  border-radius: 8px 8px 6px 6px;
+  background: #e8a654;
+  box-shadow: -3px 0 #172724, 3px 0 #172724, 0 3px #172724;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 220ms ease, transform 220ms ease;
+}
+.occupied .car { opacity: 1; transform: translateY(0); }
+.car::before {
+  position: absolute;
+  content: '';
+  inset: 8px 3px;
+  border-block: 7px solid #3d5955;
+  border-radius: 4px;
+  background: #f9c984;
+}
+.aisle { position: relative; height: 60px; }
+.aisle::after { content: ''; position: absolute; inset: 50% 4px auto; border-top: 2px dashed #899d93; }
+@media (prefers-reduced-motion: reduce) {
+  .stall, .car { transition: none; }
+}
+@media (max-width: 450px) {
+  .parking { padding: 14px; }
+  .lot { padding-inline: 6px; }
+  .occupancy-metrics { gap: 6px; }
+  .occupancy-metrics .metric { padding: 8px; }
+  .stall-status { font-size: 9px; }
+}
