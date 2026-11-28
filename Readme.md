@@ -1,4 +1,4 @@
-# Nordlot hackathon MVP
+# hackathon MVP
 
 Build a local dashboard that replays a 28-second public parking clip beside a cartoon lot map. Process the clip with YOLO before judging. As the video plays, the map shows which of six monitored stalls are available or occupied, along with the total monitored capacity.
 
