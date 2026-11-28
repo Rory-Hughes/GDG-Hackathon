@@ -12,7 +12,7 @@ py -m venv .venv
 .\.venv\Scripts\python.exe flask_app/app.py
 ```
 
-The cropped MP4 and YOLO results are included. Once Flask is installed, playback works offline. During judging, scrub to 5 seconds to see A5 available, then to 14 seconds to see A2 available as well.
+The cropped MP4 and YOLO results are included. Once Flask is installed, playback works offline. The original footage plays on the left while the animated map on the right displays stall occupancy only. During judging, scrub to 5 seconds to see A5 available, then to 14 seconds to see A2 available as well.
 
 ## Regenerate the YOLO results
 

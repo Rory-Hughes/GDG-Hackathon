@@ -38,7 +38,7 @@ main { align-items: start; }
   background: #162723;
   border-radius: 8px;
 }
-.clip-credit, #status { margin: 12px 0 0; font-size: 13px; color: #53625d; }
+.clip-credit, .map-caption, #status { margin: 12px 0 0; font-size: 13px; color: #53625d; }
 .clip-credit a { color: var(--accent); }
 .occupancy-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 0; }
 .occupancy-metrics dd { margin: 2px 0 0; }
@@ -62,6 +62,7 @@ main { align-items: start; }
   border-bottom: 0;
   background: #334c45;
   color: #e5f8df;
+  transition: background-color 220ms ease;
 }
 .stall + .stall { border-left: 0; }
 .stall.occupied { background: #475448; color: #fff1cf; }
@@ -75,9 +76,11 @@ main { align-items: start; }
   border-radius: 8px 8px 6px 6px;
   background: #e8a654;
   box-shadow: -3px 0 #172724, 3px 0 #172724, 0 3px #172724;
-  visibility: hidden;
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 220ms ease, transform 220ms ease;
 }
-.occupied .car { visibility: visible; }
+.occupied .car { opacity: 1; transform: translateY(0); }
 .car::before {
   position: absolute;
   content: '';
@@ -88,6 +91,9 @@ main { align-items: start; }
 }
 .aisle { position: relative; height: 60px; }
 .aisle::after { content: ''; position: absolute; inset: 50% 4px auto; border-top: 2px dashed #899d93; }
+@media (prefers-reduced-motion: reduce) {
+  .stall, .car { transition: none; }
+}
 @media (max-width: 450px) {
   .parking { padding: 14px; }
   .lot { padding-inline: 6px; }
